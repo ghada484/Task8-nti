@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.span{
+    color: #2DA884;
+}
+h2{
+    letter-spacing: 5;
+}
+.icons i{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #2DA884;
+    text-align: center;
+    padding-top: 2.5%;
+}
+.icons span{
+    margin-left: 20px;
+}
+.cards{
+    border-radius: 16px;
+}
+.icon{
+    color: #2DA884;
+}
+i{
+    color: #2DA884;
+    font-size: 24px;
+    padding-top: 2.5%;
+    display: inline-block;
+
+}
+.card-top{
+    padding-top: 20px;
+}
+.card-top button{
+    
+    background-color: #fff;
+    color: #2DA884;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    border: 0;
+}
+button{
+    margin-left: 75px;
+    margin-bottom: 10px;
+}
+.pricing .row{
+    margin-left: 130px;
+}
